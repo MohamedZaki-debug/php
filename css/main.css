@@ -1,0 +1,15 @@
+.btn_ind{
+    background-color: rgb(86, 53, 135); 
+    color: white;
+    border-radius: 3px;
+    border-color:rgb(86, 53, 135) ;
+    margin: 5px;
+    padding: 5px;
+    border-width: 1px;
+    text-decoration: none;
+    
+}
+
+.btn_ind:hover{
+    background-color: rgb(74, 46, 115);
+}
